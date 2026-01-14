@@ -1,0 +1,5 @@
+{
+  "name": "ZB_MUSIC_细节版",
+  "description": "A node-based musical workflow editor that analyzes songs using Gemini AI and breaks them down into constituent music theory elements.",
+  "requestFramePermissions": []
+}
